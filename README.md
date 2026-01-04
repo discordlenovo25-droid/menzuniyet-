@@ -1,0 +1,1 @@
+# iklim yardımı gigachat.py ("Bu yapay zeka yani bot iklim alakalı söyleyecek, mesela iklim değişikliği kötü durumda olduğunda.Bu NPC'ninteki Gelip iklim değişikliği ile ilgili fotoğraflar gönderiyor.")  
